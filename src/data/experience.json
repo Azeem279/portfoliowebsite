@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "position": "Frontend Developer Intern",
+    "company": "Tech Solutions",
+    "duration": "June 2022 - August 2022",
+    "description": "Worked on React and Chakra UI components for internal dashboard."
+  },
+  {
+    "id": 2,
+    "position": "Freelance Web Developer",
+    "company": "Self-Employed",
+    "duration": "2021 - 2022",
+    "description": "Built small websites using React and JS for clients."
+  }
+]
